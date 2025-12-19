@@ -1,0 +1,56 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Выбор таблиц</title>
+</head>
+<body>
+
+<h3>Выбор таблиц базы данных</h3>
+
+<form action="z10-2.php" method="get">
+
+<table border="1" cellpadding="5">
+    <tr>
+        <th>Таблицы</th>
+        <th>Отобразить<br>структуру</th>
+        <th>Отобразить<br>содержимое</th>
+    </tr>
+
+    <tr>
+        <td>Продавцы (sal)</td>
+        <td align="center">
+            <input type="checkbox" name="structure[]" value="sal">
+        </td>
+        <td align="center">
+            <input type="checkbox" name="content[]" value="sal">
+        </td>
+    </tr>
+
+    <tr>
+        <td>Покупатели (cust)</td>
+        <td align="center">
+            <input type="checkbox" name="structure[]" value="cust">
+        </td>
+        <td align="center">
+            <input type="checkbox" name="content[]" value="cust">
+        </td>
+    </tr>
+
+    <tr>
+        <td>Заказы (ord)</td>
+        <td align="center">
+            <input type="checkbox" name="structure[]" value="ord">
+        </td>
+        <td align="center">
+            <input type="checkbox" name="content[]" value="ord">
+        </td>
+    </tr>
+</table>
+
+<br>
+<input type="submit" value="Вывести">
+
+</form>
+
+</body>
+</html>
